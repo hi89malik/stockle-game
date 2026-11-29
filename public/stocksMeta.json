@@ -4,9 +4,9 @@
     "name": "Apple Inc.",
     "sector": "Information Technology",
     "industry": "Consumer Electronics",
-    "marketCap": "$4.98 Trillion",
-    "marketCapNum": 4978.1,
-    "peRatio": "38.1x",
+    "marketCap": "$5.21 Trillion",
+    "marketCapNum": 5210.4,
+    "peRatio": "39.6x",
     "foundedYear": 1976
   },
   {
@@ -14,9 +14,9 @@
     "name": "Microsoft Corporation",
     "sector": "Information Technology",
     "industry": "Software - Infrastructure",
-    "marketCap": "$3.60 Trillion",
-    "marketCapNum": 3598.1,
-    "peRatio": "25.3x",
+    "marketCap": "$3.66 Trillion",
+    "marketCapNum": 3660.0,
+    "peRatio": "25.7x",
     "foundedYear": 1975
   },
   {
@@ -24,9 +24,9 @@
     "name": "NVIDIA Corporation",
     "sector": "Information Technology",
     "industry": "Semiconductors",
-    "marketCap": "$3.03 Trillion",
-    "marketCapNum": 3031.2,
-    "peRatio": "13.5x",
+    "marketCap": "$3.63 Trillion",
+    "marketCapNum": 3633.9,
+    "peRatio": "16.0x",
     "foundedYear": 1993
   },
   {
@@ -34,9 +34,9 @@
     "name": "Alphabet Inc.",
     "sector": "Communication Services",
     "industry": "Internet Content & Information",
-    "marketCap": "$3.26 Trillion",
-    "marketCapNum": 3261.5,
-    "peRatio": "13.9x",
+    "marketCap": "$3.38 Trillion",
+    "marketCapNum": 3380.4,
+    "peRatio": "14.4x",
     "foundedYear": 1998
   },
   {
@@ -44,9 +44,9 @@
     "name": "Amazon.com Inc.",
     "sector": "Consumer Discretionary",
     "industry": "Internet Retail",
-    "marketCap": "$2.67 Trillion",
-    "marketCapNum": 2668.9,
-    "peRatio": "20.0x",
+    "marketCap": "$2.75 Trillion",
+    "marketCapNum": 2747.8,
+    "peRatio": "20.5x",
     "foundedYear": 1994
   },
   {
@@ -54,9 +54,9 @@
     "name": "Meta Platforms Inc.",
     "sector": "Communication Services",
     "industry": "Internet Content & Information",
-    "marketCap": "$1.43 Trillion",
-    "marketCapNum": 1433.6,
-    "peRatio": "19.1x",
+    "marketCap": "$1.61 Trillion",
+    "marketCapNum": 1607.8,
+    "peRatio": "21.5x",
     "foundedYear": 2004
   },
   {
@@ -64,9 +64,9 @@
     "name": "Tesla Inc.",
     "sector": "Consumer Discretionary",
     "industry": "Auto Manufacturers",
-    "marketCap": "$1.37 Trillion",
-    "marketCapNum": 1366.9,
-    "peRatio": "380.0x",
+    "marketCap": "$1.58 Trillion",
+    "marketCapNum": 1581.1,
+    "peRatio": "439.6x",
     "foundedYear": 2003
   },
   {
@@ -74,9 +74,9 @@
     "name": "Broadcom Inc.",
     "sector": "Information Technology",
     "industry": "Semiconductors",
-    "marketCap": "$1.45 Trillion",
-    "marketCapNum": 1453.1,
-    "peRatio": "38.9x",
+    "marketCap": "$1.49 Trillion",
+    "marketCapNum": 1491.0,
+    "peRatio": "39.9x",
     "foundedYear": 1961
   },
   {
@@ -84,9 +84,9 @@
     "name": "Costco Wholesale Corp.",
     "sector": "Consumer Staples",
     "industry": "Discount Stores",
-    "marketCap": "$488.4 Billion",
-    "marketCapNum": 488.4,
-    "peRatio": "53.1x",
+    "marketCap": "$486.5 Billion",
+    "marketCapNum": 486.5,
+    "peRatio": "52.4x",
     "foundedYear": 1983
   },
   {
@@ -94,9 +94,9 @@
     "name": "Netflix Inc.",
     "sector": "Communication Services",
     "industry": "Entertainment",
-    "marketCap": "$233.0 Billion",
-    "marketCapNum": 233.0,
-    "peRatio": "16.4x",
+    "marketCap": "$250.2 Billion",
+    "marketCapNum": 250.2,
+    "peRatio": "17.2x",
     "foundedYear": 1997
   },
   {
@@ -104,8 +104,8 @@
     "name": "Advanced Micro Devices",
     "sector": "Information Technology",
     "industry": "Semiconductors",
-    "marketCap": "$702.4 Billion",
-    "marketCapNum": 702.4,
+    "marketCap": "$702.6 Billion",
+    "marketCapNum": 702.6,
     "peRatio": "90.7x",
     "foundedYear": 1969
   },
@@ -114,9 +114,9 @@
     "name": "PepsiCo Inc.",
     "sector": "Consumer Staples",
     "industry": "Beverages - Non-Alcoholic",
-    "marketCap": "$191.5 Billion",
-    "marketCapNum": 191.5,
-    "peRatio": "17.7x",
+    "marketCap": "$197.1 Billion",
+    "marketCapNum": 197.1,
+    "peRatio": "18.1x",
     "foundedYear": 1898
   },
   {
@@ -124,9 +124,9 @@
     "name": "Linde plc",
     "sector": "Materials",
     "industry": "Specialty Chemicals",
-    "marketCap": "$230.8 Billion",
-    "marketCapNum": 230.8,
-    "peRatio": "33.4x",
+    "marketCap": "$244.5 Billion",
+    "marketCapNum": 244.5,
+    "peRatio": "34.8x",
     "foundedYear": 1879
   },
   {
@@ -134,9 +134,9 @@
     "name": "Adobe Inc.",
     "sector": "Information Technology",
     "industry": "Software - Infrastructure",
-    "marketCap": "$84.7 Billion",
-    "marketCapNum": 84.7,
-    "peRatio": "12.2x",
+    "marketCap": "$91.4 Billion",
+    "marketCapNum": 91.4,
+    "peRatio": "13.0x",
     "foundedYear": 1982
   },
   {
@@ -144,9 +144,9 @@
     "name": "Cisco Systems Inc.",
     "sector": "Information Technology",
     "industry": "Communication Equipment",
-    "marketCap": "$357.3 Billion",
-    "marketCapNum": 357.3,
-    "peRatio": "24.1x",
+    "marketCap": "$382.6 Billion",
+    "marketCapNum": 382.6,
+    "peRatio": "25.8x",
     "foundedYear": 1984
   },
   {
@@ -154,9 +154,9 @@
     "name": "T-Mobile US Inc.",
     "sector": "Communication Services",
     "industry": "Telecom Services",
-    "marketCap": "$175.4 Billion",
-    "marketCapNum": 175.4,
-    "peRatio": "16.0x",
+    "marketCap": "$180.3 Billion",
+    "marketCapNum": 180.3,
+    "peRatio": "16.4x",
     "foundedYear": 1994
   },
   {
@@ -164,9 +164,9 @@
     "name": "QUALCOMM Inc.",
     "sector": "Information Technology",
     "industry": "Semiconductors",
-    "marketCap": "$160.4 Billion",
-    "marketCapNum": 160.4,
-    "peRatio": "11.8x",
+    "marketCap": "$191.8 Billion",
+    "marketCapNum": 191.8,
+    "peRatio": "13.3x",
     "foundedYear": 1985
   },
   {
@@ -174,9 +174,9 @@
     "name": "Texas Instruments Inc.",
     "sector": "Information Technology",
     "industry": "Semiconductors",
-    "marketCap": "$241.0 Billion",
-    "marketCapNum": 241.0,
-    "peRatio": "34.2x",
+    "marketCap": "$257.5 Billion",
+    "marketCapNum": 257.5,
+    "peRatio": "35.1x",
     "foundedYear": 1930
   },
   {
@@ -184,9 +184,9 @@
     "name": "Amgen Inc.",
     "sector": "Healthcare",
     "industry": "Biotechnology",
-    "marketCap": "$235.6 Billion",
-    "marketCapNum": 235.6,
-    "peRatio": "25.3x",
+    "marketCap": "$256.4 Billion",
+    "marketCapNum": 256.4,
+    "peRatio": "27.2x",
     "foundedYear": 1980
   },
   {
@@ -194,9 +194,9 @@
     "name": "Intuit Inc.",
     "sector": "Information Technology",
     "industry": "Software - Application",
-    "marketCap": "$72.3 Billion",
-    "marketCapNum": 72.3,
-    "peRatio": "16.4x",
+    "marketCap": "$71.6 Billion",
+    "marketCapNum": 71.6,
+    "peRatio": "15.5x",
     "foundedYear": 1983
   },
   {
@@ -204,9 +204,9 @@
     "name": "Intuitive Surgical Inc.",
     "sector": "Healthcare",
     "industry": "Medical Instruments & Supplies",
-    "marketCap": "$138.3 Billion",
-    "marketCapNum": 138.3,
-    "peRatio": "48.3x",
+    "marketCap": "$149.1 Billion",
+    "marketCapNum": 149.1,
+    "peRatio": "52.0x",
     "foundedYear": 1995
   },
   {
@@ -214,9 +214,9 @@
     "name": "Comcast Corporation",
     "sector": "Communication Services",
     "industry": "Entertainment",
-    "marketCap": "$88.4 Billion",
-    "marketCapNum": 88.4,
-    "peRatio": "7.9x",
+    "marketCap": "$92.6 Billion",
+    "marketCapNum": 92.6,
+    "peRatio": "8.2x",
     "foundedYear": 1963
   },
   {
@@ -224,9 +224,9 @@
     "name": "Honeywell International",
     "sector": "Industrials",
     "industry": "Conglomerates",
-    "marketCap": "$67.5 Billion",
-    "marketCapNum": 67.5,
-    "peRatio": "10.5x",
+    "marketCap": "$72.5 Billion",
+    "marketCapNum": 72.5,
+    "peRatio": "11.3x",
     "foundedYear": 1906
   },
   {
@@ -234,9 +234,9 @@
     "name": "Applied Materials Inc.",
     "sector": "Information Technology",
     "industry": "Semiconductor Equipment",
-    "marketCap": "$240.2 Billion",
-    "marketCapNum": 240.2,
-    "peRatio": "24.0x",
+    "marketCap": "$255.6 Billion",
+    "marketCapNum": 255.6,
+    "peRatio": "24.7x",
     "foundedYear": 1967
   },
   {
@@ -244,9 +244,9 @@
     "name": "Booking Holdings Inc.",
     "sector": "Consumer Discretionary",
     "industry": "Travel Services",
-    "marketCap": "$107.8 Billion",
-    "marketCapNum": 107.8,
-    "peRatio": "15.7x",
+    "marketCap": "$111.8 Billion",
+    "marketCapNum": 111.8,
+    "peRatio": "16.2x",
     "foundedYear": 1997
   },
   {
@@ -254,9 +254,9 @@
     "name": "Vertex Pharmaceuticals",
     "sector": "Healthcare",
     "industry": "Biotechnology",
-    "marketCap": "$130.6 Billion",
-    "marketCapNum": 130.6,
-    "peRatio": "33.1x",
+    "marketCap": "$135.5 Billion",
+    "marketCapNum": 135.5,
+    "peRatio": "34.4x",
     "foundedYear": 1989
   },
   {
@@ -264,9 +264,9 @@
     "name": "Starbucks Corporation",
     "sector": "Consumer Discretionary",
     "industry": "Restaurants",
-    "marketCap": "$117.6 Billion",
-    "marketCapNum": 117.6,
-    "peRatio": "46.7x",
+    "marketCap": "$124.0 Billion",
+    "marketCapNum": 124.0,
+    "peRatio": "48.8x",
     "foundedYear": 1971
   },
   {
@@ -274,9 +274,9 @@
     "name": "Palo Alto Networks",
     "sector": "Information Technology",
     "industry": "Software - Infrastructure",
-    "marketCap": "$281.9 Billion",
-    "marketCapNum": 281.9,
-    "peRatio": "602.3x",
+    "marketCap": "$301.1 Billion",
+    "marketCapNum": 301.1,
+    "peRatio": "621.6x",
     "foundedYear": 2005
   },
   {
@@ -284,9 +284,9 @@
     "name": "Mondelez International",
     "sector": "Consumer Staples",
     "industry": "Confectioners",
-    "marketCap": "$83.9 Billion",
-    "marketCapNum": 83.9,
-    "peRatio": "20.9x",
+    "marketCap": "$85.8 Billion",
+    "marketCapNum": 85.8,
+    "peRatio": "21.4x",
     "foundedYear": 2012
   },
   {
@@ -294,9 +294,9 @@
     "name": "Regeneron Pharmaceuticals",
     "sector": "Healthcare",
     "industry": "Biotechnology",
-    "marketCap": "$95.2 Billion",
-    "marketCapNum": 95.2,
-    "peRatio": "20.4x",
+    "marketCap": "$102.6 Billion",
+    "marketCapNum": 102.6,
+    "peRatio": "21.9x",
     "foundedYear": 1988
   },
   {
@@ -304,9 +304,9 @@
     "name": "Automatic Data Processing",
     "sector": "Industrials",
     "industry": "Staffing & Employment Services",
-    "marketCap": "$119.1 Billion",
-    "marketCapNum": 119.1,
-    "peRatio": "26.7x",
+    "marketCap": "$126.1 Billion",
+    "marketCapNum": 126.1,
+    "peRatio": "28.1x",
     "foundedYear": 1949
   },
   {
@@ -314,9 +314,9 @@
     "name": "Lam Research Corporation",
     "sector": "Information Technology",
     "industry": "Semiconductor Equipment",
-    "marketCap": "$228.9 Billion",
-    "marketCapNum": 228.9,
-    "peRatio": "27.3x",
+    "marketCap": "$240.7 Billion",
+    "marketCapNum": 240.7,
+    "peRatio": "28.7x",
     "foundedYear": 1980
   },
   {
@@ -324,9 +324,9 @@
     "name": "Micron Technology Inc.",
     "sector": "Information Technology",
     "industry": "Semiconductors",
-    "marketCap": "$672.6 Billion",
-    "marketCapNum": 672.6,
-    "peRatio": "8.0x",
+    "marketCap": "$734.2 Billion",
+    "marketCapNum": 734.2,
+    "peRatio": "8.1x",
     "foundedYear": 1978
   },
   {
@@ -334,9 +334,9 @@
     "name": "KLA Corporation",
     "sector": "Information Technology",
     "industry": "Semiconductor Equipment",
-    "marketCap": "$165.3 Billion",
-    "marketCapNum": 165.3,
-    "peRatio": "31.8x",
+    "marketCap": "$183.5 Billion",
+    "marketCapNum": 183.5,
+    "peRatio": "35.3x",
     "foundedYear": 1975
   },
   {
@@ -344,8 +344,8 @@
     "name": "Gilead Sciences Inc.",
     "sector": "Healthcare",
     "industry": "Biotechnology",
-    "marketCap": "$206.4 Billion",
-    "marketCapNum": 206.4,
+    "marketCap": "$219.5 Billion",
+    "marketCapNum": 219.5,
     "peRatio": "14.5x",
     "foundedYear": 1987
   },
@@ -354,9 +354,9 @@
     "name": "Synopsys Inc.",
     "sector": "Information Technology",
     "industry": "Software - Infrastructure",
-    "marketCap": "$75.9 Billion",
-    "marketCapNum": 75.9,
-    "peRatio": "70.0x",
+    "marketCap": "$80.5 Billion",
+    "marketCapNum": 80.5,
+    "peRatio": "71.6x",
     "foundedYear": 1986
   },
   {
@@ -364,9 +364,9 @@
     "name": "Cadence Design Systems",
     "sector": "Information Technology",
     "industry": "Software - Application",
-    "marketCap": "$77.3 Billion",
-    "marketCapNum": 77.3,
-    "peRatio": "56.0x",
+    "marketCap": "$83.4 Billion",
+    "marketCapNum": 83.4,
+    "peRatio": "58.7x",
     "foundedYear": 1988
   },
   {
@@ -374,9 +374,9 @@
     "name": "MercadoLibre Inc.",
     "sector": "Consumer Discretionary",
     "industry": "Internet Retail",
-    "marketCap": "$68.7 Billion",
-    "marketCapNum": 68.7,
-    "peRatio": "36.3x",
+    "marketCap": "$77.7 Billion",
+    "marketCapNum": 77.7,
+    "peRatio": "41.1x",
     "foundedYear": 1999
   },
   {
@@ -384,9 +384,9 @@
     "name": "CrowdStrike Holdings",
     "sector": "Information Technology",
     "industry": "Software - Infrastructure",
-    "marketCap": "$234.9 Billion",
-    "marketCapNum": 234.9,
-    "peRatio": "3824.0x",
+    "marketCap": "$223.8 Billion",
+    "marketCapNum": 223.8,
+    "peRatio": "1810.0x",
     "foundedYear": 2011
   },
   {
@@ -394,9 +394,9 @@
     "name": "PayPal Holdings Inc.",
     "sector": "Financials",
     "industry": "Credit Services",
-    "marketCap": "$44.3 Billion",
-    "marketCapNum": 44.3,
-    "peRatio": "10.2x",
+    "marketCap": "$49.1 Billion",
+    "marketCapNum": 49.1,
+    "peRatio": "11.3x",
     "foundedYear": 1998
   },
   {
@@ -404,9 +404,9 @@
     "name": "NXP Semiconductors",
     "sector": "Information Technology",
     "industry": "Semiconductors",
-    "marketCap": "$59.3 Billion",
-    "marketCapNum": 59.3,
-    "peRatio": "18.5x",
+    "marketCap": "$63.8 Billion",
+    "marketCapNum": 63.8,
+    "peRatio": "19.9x",
     "foundedYear": 2006
   },
   {
@@ -414,9 +414,9 @@
     "name": "Marriott International",
     "sector": "Consumer Discretionary",
     "industry": "Lodging",
-    "marketCap": "$104.7 Billion",
-    "marketCapNum": 104.7,
-    "peRatio": "40.5x",
+    "marketCap": "$108.4 Billion",
+    "marketCapNum": 108.4,
+    "peRatio": "42.0x",
     "foundedYear": 1927
   },
   {
@@ -424,9 +424,9 @@
     "name": "CSX Corporation",
     "sector": "Industrials",
     "industry": "Railroads",
-    "marketCap": "$90.5 Billion",
-    "marketCapNum": 90.5,
-    "peRatio": "25.6x",
+    "marketCap": "$94.7 Billion",
+    "marketCapNum": 94.7,
+    "peRatio": "26.8x",
     "foundedYear": 1827
   },
   {
@@ -434,9 +434,9 @@
     "name": "O'Reilly Automotive",
     "sector": "Consumer Discretionary",
     "industry": "Specialty Retail",
-    "marketCap": "$74.3 Billion",
-    "marketCapNum": 74.3,
-    "peRatio": "28.4x",
+    "marketCap": "$77.2 Billion",
+    "marketCapNum": 77.2,
+    "peRatio": "29.6x",
     "foundedYear": 1957
   },
   {
@@ -444,9 +444,9 @@
     "name": "Cintas Corporation",
     "sector": "Industrials",
     "industry": "Specialty Business Services",
-    "marketCap": "$87.4 Billion",
-    "marketCapNum": 87.4,
-    "peRatio": "43.4x",
+    "marketCap": "$90.8 Billion",
+    "marketCapNum": 90.8,
+    "peRatio": "45.1x",
     "foundedYear": 1968
   },
   {
@@ -454,9 +454,9 @@
     "name": "Charter Communications",
     "sector": "Communication Services",
     "industry": "Entertainment",
-    "marketCap": "$23.0 Billion",
-    "marketCapNum": 23.0,
-    "peRatio": "12.1x",
+    "marketCap": "$27.6 Billion",
+    "marketCapNum": 27.6,
+    "peRatio": "14.5x",
     "foundedYear": 1993
   },
   {
@@ -464,9 +464,9 @@
     "name": "Airbnb Inc.",
     "sector": "Consumer Discretionary",
     "industry": "Travel Services",
-    "marketCap": "$101.7 Billion",
-    "marketCapNum": 101.7,
-    "peRatio": "32.0x",
+    "marketCap": "$106.9 Billion",
+    "marketCapNum": 106.9,
+    "peRatio": "32.3x",
     "foundedYear": 2008
   },
   {
@@ -474,9 +474,9 @@
     "name": "PACCAR Inc.",
     "sector": "Industrials",
     "industry": "Heavy Construction Machinery",
-    "marketCap": "$53.8 Billion",
-    "marketCapNum": 53.8,
-    "peRatio": "19.5x",
+    "marketCap": "$57.9 Billion",
+    "marketCapNum": 57.9,
+    "peRatio": "20.6x",
     "foundedYear": 1905
   },
   {
@@ -484,9 +484,9 @@
     "name": "Lululemon Athletica",
     "sector": "Consumer Discretionary",
     "industry": "Apparel Retail",
-    "marketCap": "$11.9 Billion",
-    "marketCapNum": 11.9,
-    "peRatio": "8.4x",
+    "marketCap": "$12.5 Billion",
+    "marketCapNum": 12.5,
+    "peRatio": "8.8x",
     "foundedYear": 1998
   },
   {
@@ -494,9 +494,9 @@
     "name": "Monster Beverage Corp.",
     "sector": "Consumer Staples",
     "industry": "Beverages - Non-Alcoholic",
-    "marketCap": "$85.5 Billion",
-    "marketCapNum": 85.5,
-    "peRatio": "39.7x",
+    "marketCap": "$83.4 Billion",
+    "marketCapNum": 83.4,
+    "peRatio": "38.7x",
     "foundedYear": 1935
   },
   {
@@ -504,9 +504,9 @@
     "name": "Keurig Dr Pepper Inc.",
     "sector": "Consumer Staples",
     "industry": "Beverages - Non-Alcoholic",
-    "marketCap": "$49.7 Billion",
-    "marketCapNum": 49.7,
-    "peRatio": "31.4x",
+    "marketCap": "$50.6 Billion",
+    "marketCapNum": 50.6,
+    "peRatio": "32.2x",
     "foundedYear": 2018
   },
   {
@@ -514,9 +514,9 @@
     "name": "DexCom Inc.",
     "sector": "Healthcare",
     "industry": "Medical Devices",
-    "marketCap": "$29.6 Billion",
-    "marketCapNum": 29.6,
-    "peRatio": "31.2x",
+    "marketCap": "$31.8 Billion",
+    "marketCapNum": 31.8,
+    "peRatio": "33.4x",
     "foundedYear": 1999
   },
   {
@@ -524,9 +524,9 @@
     "name": "Fortinet Inc.",
     "sector": "Information Technology",
     "industry": "Software - Infrastructure",
-    "marketCap": "$91.5 Billion",
-    "marketCapNum": 91.5,
-    "peRatio": "40.7x",
+    "marketCap": "$102.5 Billion",
+    "marketCapNum": 102.5,
+    "peRatio": "45.6x",
     "foundedYear": 2000
   },
   {
@@ -534,8 +534,8 @@
     "name": "The Kraft Heinz Company",
     "sector": "Consumer Staples",
     "industry": "Packaged Foods",
-    "marketCap": "$30.1 Billion",
-    "marketCapNum": 30.1,
+    "marketCap": "$31.4 Billion",
+    "marketCapNum": 31.4,
     "peRatio": "13.8x",
     "foundedYear": 2015
   },
@@ -544,9 +544,9 @@
     "name": "Analog Devices Inc.",
     "sector": "Information Technology",
     "industry": "Semiconductors",
-    "marketCap": "$167.6 Billion",
-    "marketCapNum": 167.6,
-    "peRatio": "41.1x",
+    "marketCap": "$167.0 Billion",
+    "marketCapNum": 167.0,
+    "peRatio": "32.6x",
     "foundedYear": 1965
   },
   {
@@ -554,9 +554,9 @@
     "name": "Ross Stores Inc.",
     "sector": "Consumer Discretionary",
     "industry": "Apparel Retail",
-    "marketCap": "$68.5 Billion",
-    "marketCapNum": 68.5,
-    "peRatio": "24.8x",
+    "marketCap": "$71.6 Billion",
+    "marketCapNum": 71.6,
+    "peRatio": "26.1x",
     "foundedYear": 1982
   },
   {
@@ -564,9 +564,9 @@
     "name": "Copart Inc.",
     "sector": "Industrials",
     "industry": "Specialty Business Services",
-    "marketCap": "$28.8 Billion",
-    "marketCapNum": 28.8,
-    "peRatio": "20.1x",
+    "marketCap": "$30.8 Billion",
+    "marketCapNum": 30.8,
+    "peRatio": "21.4x",
     "foundedYear": 1982
   },
   {
@@ -574,9 +574,9 @@
     "name": "IDEXX Laboratories Inc.",
     "sector": "Healthcare",
     "industry": "Diagnostics & Research",
-    "marketCap": "$53.3 Billion",
-    "marketCapNum": 53.3,
-    "peRatio": "45.6x",
+    "marketCap": "$56.7 Billion",
+    "marketCapNum": 56.7,
+    "peRatio": "48.5x",
     "foundedYear": 1983
   },
   {
@@ -584,9 +584,9 @@
     "name": "Paychex Inc.",
     "sector": "Industrials",
     "industry": "Staffing & Employment Services",
-    "marketCap": "$40.1 Billion",
-    "marketCapNum": 40.1,
-    "peRatio": "22.3x",
+    "marketCap": "$42.1 Billion",
+    "marketCapNum": 42.1,
+    "peRatio": "23.5x",
     "foundedYear": 1971
   },
   {
@@ -594,9 +594,9 @@
     "name": "Exelon Corporation",
     "sector": "Utilities",
     "industry": "Utilities - Regulated Electric",
-    "marketCap": "$47.3 Billion",
-    "marketCapNum": 47.3,
-    "peRatio": "17.9x",
+    "marketCap": "$48.3 Billion",
+    "marketCapNum": 48.3,
+    "peRatio": "18.2x",
     "foundedYear": 2000
   },
   {
@@ -604,9 +604,9 @@
     "name": "Fastenal Company",
     "sector": "Industrials",
     "industry": "Industrial Distribution",
-    "marketCap": "$58.1 Billion",
-    "marketCapNum": 58.1,
-    "peRatio": "41.1x",
+    "marketCap": "$61.3 Billion",
+    "marketCapNum": 61.3,
+    "peRatio": "43.1x",
     "foundedYear": 1967
   },
   {
@@ -614,8 +614,8 @@
     "name": "Constellation Energy",
     "sector": "Utilities",
     "industry": "Utilities - Renewable",
-    "marketCap": "$83.5 Billion",
-    "marketCapNum": 83.5,
+    "marketCap": "$83.7 Billion",
+    "marketCapNum": 83.7,
     "peRatio": "19.1x",
     "foundedYear": 1816
   },
@@ -624,9 +624,9 @@
     "name": "Atlassian Corporation",
     "sector": "Information Technology",
     "industry": "Software - Application",
-    "marketCap": "$33.9 Billion",
-    "marketCapNum": 33.9,
-    "peRatio": "408.0x",
+    "marketCap": "$36.8 Billion",
+    "marketCapNum": 36.8,
+    "peRatio": "442.3x",
     "foundedYear": 2002
   },
   {
@@ -634,9 +634,9 @@
     "name": "Verisk Analytics Inc.",
     "sector": "Industrials",
     "industry": "Consulting Services",
-    "marketCap": "$25.9 Billion",
-    "marketCapNum": 25.9,
-    "peRatio": "30.6x",
+    "marketCap": "$26.1 Billion",
+    "marketCapNum": 26.1,
+    "peRatio": "31.0x",
     "foundedYear": 1971
   },
   {
@@ -644,9 +644,9 @@
     "name": "Diamondback Energy",
     "sector": "Energy",
     "industry": "Oil & Gas E&P",
-    "marketCap": "$49.1 Billion",
-    "marketCapNum": 49.1,
-    "peRatio": "23.7x",
+    "marketCap": "$50.9 Billion",
+    "marketCapNum": 50.9,
+    "peRatio": "24.5x",
     "foundedYear": 2007
   },
   {
@@ -654,9 +654,9 @@
     "name": "Biogen Inc.",
     "sector": "Healthcare",
     "industry": "Biotechnology",
-    "marketCap": "$36.9 Billion",
-    "marketCapNum": 36.9,
-    "peRatio": "108.0x",
+    "marketCap": "$39.1 Billion",
+    "marketCapNum": 39.1,
+    "peRatio": "114.4x",
     "foundedYear": 1978
   },
   {
@@ -664,9 +664,9 @@
     "name": "Dollar Tree Inc.",
     "sector": "Consumer Staples",
     "industry": "Discount Stores",
-    "marketCap": "$25.9 Billion",
-    "marketCapNum": 25.9,
-    "peRatio": "16.8x",
+    "marketCap": "$27.6 Billion",
+    "marketCapNum": 27.6,
+    "peRatio": "18.4x",
     "foundedYear": 1986
   },
   {
@@ -674,8 +674,8 @@
     "name": "Zscaler Inc.",
     "sector": "Information Technology",
     "industry": "Software - Infrastructure",
-    "marketCap": "$31.8 Billion",
-    "marketCapNum": 31.8,
+    "marketCap": "$39.3 Billion",
+    "marketCapNum": 39.3,
     "peRatio": "72.5x",
     "foundedYear": 2007
   },
@@ -684,8 +684,8 @@
     "name": "Intel Corporation",
     "sector": "Information Technology",
     "industry": "Semiconductors",
-    "marketCap": "$272.6 Billion",
-    "marketCapNum": 272.6,
+    "marketCap": "$305.1 Billion",
+    "marketCapNum": 305.1,
     "peRatio": "36.4x",
     "foundedYear": 1968
   },
@@ -694,9 +694,9 @@
     "name": "Dell Technologies",
     "sector": "Information Technology",
     "industry": "Computer Hardware",
-    "marketCap": "$176.8 Billion",
-    "marketCapNum": 176.8,
-    "peRatio": "16.2x",
+    "marketCap": "$201.5 Billion",
+    "marketCapNum": 201.5,
+    "peRatio": "18.4x",
     "foundedYear": 1984
   },
   {
@@ -704,9 +704,9 @@
     "name": "Microchip Technology",
     "sector": "Information Technology",
     "industry": "Semiconductors",
-    "marketCap": "$30.2 Billion",
-    "marketCapNum": 30.2,
-    "peRatio": "41.7x",
+    "marketCap": "$32.9 Billion",
+    "marketCapNum": 32.9,
+    "peRatio": "45.4x",
     "foundedYear": 1989
   },
   {
@@ -714,8 +714,8 @@
     "name": "eBay Inc.",
     "sector": "Consumer Discretionary",
     "industry": "Internet Retail",
-    "marketCap": "$50.7 Billion",
-    "marketCapNum": 50.7,
+    "marketCap": "$49.8 Billion",
+    "marketCapNum": 49.8,
     "peRatio": "25.2x",
     "foundedYear": 1995
   },
@@ -724,9 +724,9 @@
     "name": "Sirius XM Holdings",
     "sector": "Communication Services",
     "industry": "Entertainment",
-    "marketCap": "$10.4 Billion",
-    "marketCapNum": 10.4,
-    "peRatio": "12.1x",
+    "marketCap": "$11.1 Billion",
+    "marketCapNum": 11.1,
+    "peRatio": "12.9x",
     "foundedYear": 1990
   },
   {
@@ -734,9 +734,9 @@
     "name": "Enphase Energy Inc.",
     "sector": "Information Technology",
     "industry": "Solar",
-    "marketCap": "$2.6 Billion",
-    "marketCapNum": 2.6,
-    "peRatio": "29.3x",
+    "marketCap": "$2.9 Billion",
+    "marketCapNum": 2.9,
+    "peRatio": "31.0x",
     "foundedYear": 2006
   },
   {
@@ -744,9 +744,9 @@
     "name": "Datadog Inc.",
     "sector": "Information Technology",
     "industry": "Software - Application",
-    "marketCap": "$56.8 Billion",
-    "marketCapNum": 56.8,
-    "peRatio": "218.6x",
+    "marketCap": "$59.8 Billion",
+    "marketCapNum": 59.8,
+    "peRatio": "221.0x",
     "foundedYear": 2010
   },
   {
@@ -754,9 +754,9 @@
     "name": "Zoom Video Communications",
     "sector": "Information Technology",
     "industry": "Software - Application",
-    "marketCap": "$23.7 Billion",
-    "marketCapNum": 23.7,
-    "peRatio": "7.5x",
+    "marketCap": "$25.9 Billion",
+    "marketCapNum": 25.9,
+    "peRatio": "9.0x",
     "foundedYear": 2011
   },
   {
@@ -764,9 +764,9 @@
     "name": "DocuSign Inc.",
     "sector": "Information Technology",
     "industry": "Software - Application",
-    "marketCap": "$13.9 Billion",
-    "marketCapNum": 13.9,
-    "peRatio": "45.5x",
+    "marketCap": "$15.1 Billion",
+    "marketCapNum": 15.1,
+    "peRatio": "49.2x",
     "foundedYear": 2003
   },
   {
@@ -774,9 +774,9 @@
     "name": "Okta Inc.",
     "sector": "Information Technology",
     "industry": "Software - Infrastructure",
-    "marketCap": "$33.5 Billion",
-    "marketCapNum": 33.5,
-    "peRatio": "115.3x",
+    "marketCap": "$36.3 Billion",
+    "marketCapNum": 36.3,
+    "peRatio": "125.0x",
     "foundedYear": 2009
   },
   {
@@ -784,8 +784,8 @@
     "name": "Coinbase Global Inc.",
     "sector": "Financials",
     "industry": "Financial Data & Exchanges",
-    "marketCap": "$27.0 Billion",
-    "marketCapNum": 27.0,
+    "marketCap": "$28.3 Billion",
+    "marketCapNum": 28.3,
     "peRatio": "39.5x",
     "foundedYear": 2012
   },
@@ -794,8 +794,8 @@
     "name": "Rivian Automotive Inc.",
     "sector": "Consumer Discretionary",
     "industry": "Auto Manufacturers",
-    "marketCap": "$15.1 Billion",
-    "marketCapNum": 15.1,
+    "marketCap": "$17.8 Billion",
+    "marketCapNum": 17.8,
     "peRatio": "N/A (Growth)",
     "foundedYear": 2009
   },
@@ -804,7 +804,7 @@
     "name": "Lucid Group Inc.",
     "sector": "Consumer Discretionary",
     "industry": "Auto Manufacturers",
-    "marketCap": "$990.6 Million",
+    "marketCap": "$1.0 Billion",
     "marketCapNum": 1.0,
     "peRatio": "N/A (Growth)",
     "foundedYear": 2007
@@ -814,9 +814,9 @@
     "name": "Palantir Technologies",
     "sector": "Information Technology",
     "industry": "Software - Infrastructure",
-    "marketCap": "$345.7 Billion",
-    "marketCapNum": 345.7,
-    "peRatio": "101.0x",
+    "marketCap": "$414.8 Billion",
+    "marketCapNum": 414.8,
+    "peRatio": "121.2x",
     "foundedYear": 2003
   },
   {
@@ -824,9 +824,9 @@
     "name": "Arm Holdings plc",
     "sector": "Information Technology",
     "industry": "Semiconductors",
-    "marketCap": "$162.9 Billion",
-    "marketCapNum": 162.9,
-    "peRatio": "174.9x",
+    "marketCap": "$183.6 Billion",
+    "marketCapNum": 183.6,
+    "peRatio": "197.2x",
     "foundedYear": 1990
   },
   {
@@ -834,9 +834,9 @@
     "name": "Super Micro Computer",
     "sector": "Information Technology",
     "industry": "Computer Hardware",
-    "marketCap": "$14.3 Billion",
-    "marketCapNum": 14.3,
-    "peRatio": "4.6x",
+    "marketCap": "$15.7 Billion",
+    "marketCapNum": 15.7,
+    "peRatio": "5.0x",
     "foundedYear": 1993
   },
   {
@@ -844,9 +844,9 @@
     "name": "MongoDB Inc.",
     "sector": "Information Technology",
     "industry": "Software - Infrastructure",
-    "marketCap": "$23.0 Billion",
-    "marketCapNum": 23.0,
-    "peRatio": "397.1x",
+    "marketCap": "$25.8 Billion",
+    "marketCapNum": 25.8,
+    "peRatio": "438.5x",
     "foundedYear": 2007
   },
   {
@@ -854,8 +854,8 @@
     "name": "Cloudflare Inc.",
     "sector": "Information Technology",
     "industry": "Software - Infrastructure",
-    "marketCap": "$98.5 Billion",
-    "marketCapNum": 98.5,
+    "marketCap": "$106.4 Billion",
+    "marketCapNum": 106.4,
     "peRatio": "92.1x",
     "foundedYear": 2009
   },
@@ -864,9 +864,9 @@
     "name": "DoorDash Inc.",
     "sector": "Consumer Discretionary",
     "industry": "Internet Retail",
-    "marketCap": "$66.5 Billion",
-    "marketCapNum": 66.5,
-    "peRatio": "63.3x",
+    "marketCap": "$73.2 Billion",
+    "marketCapNum": 73.2,
+    "peRatio": "69.1x",
     "foundedYear": 2013
   },
   {
@@ -874,9 +874,9 @@
     "name": "Shopify Inc.",
     "sector": "Information Technology",
     "industry": "Software - Application",
-    "marketCap": "$159.2 Billion",
-    "marketCapNum": 159.2,
-    "peRatio": "75.9x",
+    "marketCap": "$182.4 Billion",
+    "marketCapNum": 182.4,
+    "peRatio": "82.0x",
     "foundedYear": 2006
   },
   {
@@ -884,9 +884,9 @@
     "name": "Spotify Technology S.A.",
     "sector": "Communication Services",
     "industry": "Entertainment",
-    "marketCap": "$118.6 Billion",
-    "marketCapNum": 118.6,
-    "peRatio": "35.2x",
+    "marketCap": "$127.5 Billion",
+    "marketCapNum": 127.5,
+    "peRatio": "37.6x",
     "foundedYear": 2006
   },
   {
@@ -894,9 +894,9 @@
     "name": "Uber Technologies Inc.",
     "sector": "Industrials",
     "industry": "Software - Infrastructure",
-    "marketCap": "$129.6 Billion",
-    "marketCapNum": 129.6,
-    "peRatio": "37.3x",
+    "marketCap": "$136.1 Billion",
+    "marketCapNum": 136.1,
+    "peRatio": "39.2x",
     "foundedYear": 2009
   },
   {
@@ -904,9 +904,9 @@
     "name": "Marvell Technology Inc.",
     "sector": "Information Technology",
     "industry": "Semiconductors",
-    "marketCap": "$110.0 Billion",
-    "marketCapNum": 110.0,
-    "peRatio": "40.2x",
+    "marketCap": "$126.5 Billion",
+    "marketCapNum": 126.5,
+    "peRatio": "46.2x",
     "foundedYear": 1995
   },
   {
@@ -914,8 +914,8 @@
     "name": "Snowflake Inc.",
     "sector": "Information Technology",
     "industry": "Software - Infrastructure",
-    "marketCap": "$89.9 Billion",
-    "marketCapNum": 89.9,
+    "marketCap": "$97.5 Billion",
+    "marketCapNum": 97.5,
     "peRatio": "N/A (Growth)",
     "foundedYear": 2012
   },
@@ -924,8 +924,8 @@
     "name": "Roblox Corporation",
     "sector": "Communication Services",
     "industry": "Electronic Gaming",
-    "marketCap": "$33.4 Billion",
-    "marketCapNum": 33.4,
+    "marketCap": "$41.1 Billion",
+    "marketCapNum": 41.1,
     "peRatio": "N/A (Growth)",
     "foundedYear": 2004
   },
@@ -934,9 +934,9 @@
     "name": "Robinhood Markets Inc.",
     "sector": "Financials",
     "industry": "Capital Markets",
-    "marketCap": "$56.0 Billion",
-    "marketCapNum": 56.0,
-    "peRatio": "28.6x",
+    "marketCap": "$61.2 Billion",
+    "marketCapNum": 61.2,
+    "peRatio": "30.3x",
     "foundedYear": 2013
   },
   {
@@ -944,8 +944,8 @@
     "name": "Take-Two Interactive",
     "sector": "Communication Services",
     "industry": "Electronic Gaming",
-    "marketCap": "$39.3 Billion",
-    "marketCapNum": 39.3,
+    "marketCap": "$43.1 Billion",
+    "marketCapNum": 43.1,
     "peRatio": "31.4x",
     "foundedYear": 1993
   },
@@ -954,9 +954,9 @@
     "name": "Old Dominion Freight Line",
     "sector": "Industrials",
     "industry": "Trucking",
-    "marketCap": "$34.6 Billion",
-    "marketCapNum": 34.6,
-    "peRatio": "30.2x",
+    "marketCap": "$36.3 Billion",
+    "marketCapNum": 36.3,
+    "peRatio": "31.4x",
     "foundedYear": 1934
   },
   {
@@ -964,9 +964,9 @@
     "name": "ON Semiconductor",
     "sector": "Information Technology",
     "industry": "Semiconductors",
-    "marketCap": "$23.7 Billion",
-    "marketCapNum": 23.7,
-    "peRatio": "35.6x",
+    "marketCap": "$25.8 Billion",
+    "marketCapNum": 25.8,
+    "peRatio": "38.7x",
     "foundedYear": 1999
   },
   {
@@ -974,9 +974,9 @@
     "name": "Baker Hughes Company",
     "sector": "Energy",
     "industry": "Oil & Gas Equipment & Services",
-    "marketCap": "$44.5 Billion",
-    "marketCapNum": 44.5,
-    "peRatio": "15.4x",
+    "marketCap": "$47.1 Billion",
+    "marketCapNum": 47.1,
+    "peRatio": "16.3x",
     "foundedYear": 1907
   },
   {
@@ -984,9 +984,9 @@
     "name": "The Walt Disney Company",
     "sector": "Communication Services",
     "industry": "Entertainment",
-    "marketCap": "$201.5 Billion",
-    "marketCapNum": 201.5,
-    "peRatio": "21.0x",
+    "marketCap": "$217.3 Billion",
+    "marketCapNum": 217.3,
+    "peRatio": "22.3x",
     "foundedYear": 1923
   },
   {
@@ -994,9 +994,9 @@
     "name": "NIKE Inc.",
     "sector": "Consumer Discretionary",
     "industry": "Footwear & Accessories",
-    "marketCap": "$48.9 Billion",
-    "marketCapNum": 48.9,
-    "peRatio": "15.8x",
+    "marketCap": "$55.4 Billion",
+    "marketCapNum": 55.4,
+    "peRatio": "17.9x",
     "foundedYear": 1964
   }
 ]
